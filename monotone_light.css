@@ -1,0 +1,137 @@
+/* ============================================================
+LIGHT: MONOTONE
+Pure paper-white — near-white neutral surfaces, deep graphite
+accent, no hue anywhere. Every colour is a shade of gray.
+Higher contrast: lighter surfaces, darker text, stronger dividers.
+============================================================ */
+html[data-theme="basic-light-monotone"] {
+  color-scheme: light;
+
+  .heading-h1, .heading-h2, .heading-h3,
+  .heading-h4, .heading-h5, .heading-h6 {
+    color: #0a0a0a;
+    text-shadow: 0 1px 3px rgba(255,255,255,.6);
+  }
+
+  /* --- surfaces --- */
+  --color-bg-950: #fcfcfc;
+  --color-bg-900: #f9f9f9;
+  --color-bg-800: #f2f2f2;
+  --color-bg-700: #e9e9e9;
+  --color-bg-600: #dcdcdc;
+  --color-bg-500: #cccccc;
+  --color-bg-400: #b5b5b5;
+  --color-bg-300: #919191;
+
+  /* --- primary / accent --- */
+  --color-primary-400: #2e2e2e;
+  --color-primary-500: #2e2e2e;
+  --color-primary-600: #505050;
+  --color-primary-700: #737373;
+  --color-primary-text-100: #fcfcfc;
+
+  /* --- text --- */
+  --color-text-50: #0a0a0a;
+  --color-text-100: #0a0a0a;
+  --color-text-400: #1c1c1c;
+  --color-text-700: #4f4f4f;
+
+  --ed-caret-self-fg: var(--color-primary-500);
+  --ed-caret-self-background: color-mix(in srgb, currentColor 25%, transparent);
+  --ed-caret-self-border-width: 0px;
+  --ed-caret-self-box-shadow: 0 0 2px currentColor;
+  --ed-caret-self-radius: 2px;
+
+  /* --- chrome --- */
+  --titlebar-bg-color: var(--color-bg-950);
+  --panel-bg-color: var(--color-bg-900);
+  --side-bg-color: var(--color-bg-800);
+  --status-bg-color: var(--color-bg-800);
+  --divider-color: rgba(25,25,25,.14);
+  --input-bg-color: #ffffff;
+  --input-border-focus: 1px solid var(--color-primary-500);
+  --input-border-shadow:
+    0 0 12px color-mix(in srgb, var(--color-primary-500) 30%, transparent);
+
+  --cmdpal-bg-color: var(--color-bg-800);
+  --cmdpal-selected-bg-color: #3a3a3a;
+  --cmdpal-selected-fg-color: #ffffff;
+
+  --text-ok: #3d3d3d;
+  --text-warning: #666666;
+  --text-error: #111111;
+
+  /* --- checkboxes --- */
+  --ed-check-div-border: #2e2e2e;
+  --ed-check-div-hover-bg: #e0e0e0;
+  --ed-check-div-hover-border: #111111;
+  --ed-check-done-bg: #2e2e2e;
+  --ed-check-done-fg: #fcfcfc;
+  --ed-check-done-border: #505050;
+  --ed-check-started-fg: var(--ed-check-div-border);
+  --ed-check-blocked-fg: #5a5a5a;
+  --ed-check-blocked-border: #5a5a5a;
+
+  .listitem.listitem-task.state-done .lineitem-text {
+    color: #8a8a8a !important;
+    text-decoration-color: #8a8a8a !important;
+  }
+
+  /* --- inline references --- */
+  --ed-hashtag-bg: rgba(46,46,46,.12);
+  --ed-hashtag-color: #2a2a2a;
+  --ed-mention-bg: #e4e4e4;
+  --ed-mention-color: #2c2c2c;
+  --ed-mention-hover-bg: #d6d6d6;
+  --ed-mention-hover-color: #0f0f0f;
+  --ed-datetime-bg: #e4e4e4;
+  --ed-datetime-color: #3a3a3a;
+  --ed-inlineref-fg: #484848;
+  --ed-inlineref-icon-fg: #484848;
+  --ed-inlineref-underline: #484848;
+  --ed-ref-fg: #484848;
+  --ed-ref-icon-fg: #484848;
+  --ed-ref-underline: #484848;
+  --ed-link-color: #333333;
+  --ed-link-hover-color: #000000;
+
+  /* --- logo glow --- */
+  --logo-color: #2e2e2e;
+  --logo-glow-shadow:
+    0 0 15px rgba(46,46,46,.35), 0 0 30px rgba(46,46,46,.22), 0 0 45px rgba(46,46,46,.12);
+  --shadow-primary-glow:
+    0 0 15px rgba(46,46,46,.35), 0 0 30px rgba(46,46,46,.22), 0 0 45px rgba(46,46,46,.12);
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-primary-500) 25%, transparent);
+  }
+
+  .panel, .sidebar {
+    box-shadow: inset 0 0 0 1px rgba(46,46,46,.10);
+  }
+
+  button, .button, .listitem {
+    transition: background .15s ease, color .15s ease, box-shadow .15s ease;
+  }
+  button:hover, .button:hover {
+    filter: brightness(0.95);
+  }
+
+  a { color: #333333; }
+  a:hover { color: #000000; }
+
+  code {
+    background: rgba(46,46,46,.10);
+    color: #222222;
+    border-radius: 4px;
+  }
+
+  blockquote {
+    border-left: 3px solid #2e2e2e;
+    color: #5a5a5a;
+  }
+
+  hr {
+    border-color: rgba(25,25,25,.3);
+  }
+}
