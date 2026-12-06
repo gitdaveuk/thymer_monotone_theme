@@ -1,0 +1,137 @@
+/* ============================================================
+DARK: MONOTONE
+Pure graphite midnight — near-black neutral surfaces, bright silver
+accent, no hue anywhere. Every colour is a shade of gray.
+Higher contrast: darker surfaces, brighter text, stronger dividers.
+============================================================ */
+html[data-theme="basic-dark-monotone"] {
+  color-scheme: dark;
+
+  .heading-h1, .heading-h2, .heading-h3,
+  .heading-h4, .heading-h5, .heading-h6 {
+    color: #f5f5f5;
+    text-shadow: 0 1px 3px rgba(0,0,0,.6);
+  }
+
+  /* --- surfaces --- */
+  --color-bg-950: #040404;
+  --color-bg-900: #080808;
+  --color-bg-800: #0f0f0f;
+  --color-bg-700: #181818;
+  --color-bg-600: #232323;
+  --color-bg-500: #333333;
+  --color-bg-400: #4a4a4a;
+  --color-bg-300: #6e6e6e;
+
+  /* --- primary / accent --- */
+  --color-primary-400: #d0d0d0;
+  --color-primary-500: #d0d0d0;
+  --color-primary-600: #adadad;
+  --color-primary-700: #8a8a8a;
+  --color-primary-text-100: #040404;
+
+  /* --- text --- */
+  --color-text-50: #f5f5f5;
+  --color-text-100: #f5f5f5;
+  --color-text-400: #e3e3e3;
+  --color-text-700: #b0b0b0;
+
+  --ed-caret-self-fg: var(--color-primary-500);
+  --ed-caret-self-background: color-mix(in srgb, currentColor 25%, transparent);
+  --ed-caret-self-border-width: 0px;
+  --ed-caret-self-box-shadow: 0 0 2px currentColor;
+  --ed-caret-self-radius: 2px;
+
+  /* --- chrome --- */
+  --titlebar-bg-color: var(--color-bg-950);
+  --panel-bg-color: var(--color-bg-900);
+  --side-bg-color: var(--color-bg-800);
+  --status-bg-color: var(--color-bg-800);
+  --divider-color: rgba(230,230,230,.14);
+  --input-bg-color: #020202;
+  --input-border-focus: 1px solid var(--color-primary-500);
+  --input-border-shadow:
+    0 0 12px color-mix(in srgb, var(--color-primary-500) 40%, transparent);
+
+  --cmdpal-bg-color: var(--color-bg-800);
+  --cmdpal-selected-bg-color: #4a4a4a;
+  --cmdpal-selected-fg-color: #ffffff;
+
+  --text-ok: #c8c8c8;
+  --text-warning: #a8a8a8;
+  --text-error: #ededed;
+
+  /* --- checkboxes --- */
+  --ed-check-div-border: #d0d0d0;
+  --ed-check-div-hover-bg: #1f1f1f;
+  --ed-check-div-hover-border: #e8e8e8;
+  --ed-check-done-bg: #d0d0d0;
+  --ed-check-done-fg: #040404;
+  --ed-check-done-border: #adadad;
+  --ed-check-started-fg: var(--ed-check-div-border);
+  --ed-check-blocked-fg: #bdbdbd;
+  --ed-check-blocked-border: #bdbdbd;
+
+  .listitem.listitem-task.state-done .lineitem-text {
+    color: #777777 !important;
+    text-decoration-color: #777777 !important;
+  }
+
+  /* --- inline references --- */
+  --ed-hashtag-bg: rgba(208,208,208,.18);
+  --ed-hashtag-color: #e0e0e0;
+  --ed-mention-bg: #1f1f1f;
+  --ed-mention-color: #dcdcdc;
+  --ed-mention-hover-bg: #2b2b2b;
+  --ed-mention-hover-color: #f0f0f0;
+  --ed-datetime-bg: #1f1f1f;
+  --ed-datetime-color: #cfcfcf;
+  --ed-inlineref-fg: #c2c2c2;
+  --ed-inlineref-icon-fg: #c2c2c2;
+  --ed-inlineref-underline: #c2c2c2;
+  --ed-ref-fg: #c2c2c2;
+  --ed-ref-icon-fg: #c2c2c2;
+  --ed-ref-underline: #c2c2c2;
+  --ed-link-color: #cfcfcf;
+  --ed-link-hover-color: #f0f0f0;
+
+  /* --- logo glow --- */
+  --logo-color: #d0d0d0;
+  --logo-glow-shadow:
+    0 0 15px rgba(208,208,208,.6), 0 0 30px rgba(208,208,208,.4), 0 0 45px rgba(208,208,208,.2);
+  --shadow-primary-glow:
+    0 0 15px rgba(208,208,208,.6), 0 0 30px rgba(208,208,208,.4), 0 0 45px rgba(208,208,208,.2);
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-primary-500) 35%, transparent);
+  }
+
+  .panel, .sidebar {
+    box-shadow: inset 0 0 0 1px rgba(208,208,208,.10);
+  }
+
+  button, .button, .listitem {
+    transition: background .15s ease, color .15s ease, box-shadow .15s ease;
+  }
+  button:hover, .button:hover {
+    filter: brightness(1.1);
+  }
+
+  a { color: #cfcfcf; }
+  a:hover { color: #f0f0f0; }
+
+  code {
+    background: rgba(208,208,208,.16);
+    color: #dcdcdc;
+    border-radius: 4px;
+  }
+
+  blockquote {
+    border-left: 3px solid #d0d0d0;
+    color: #a8a8a8;
+  }
+
+  hr {
+    border-color: rgba(230,230,230,.3);
+  }
+}
